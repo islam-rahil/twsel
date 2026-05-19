@@ -1,0 +1,15 @@
+.state {
+  transition: fill .2s ease, stroke .2s ease;
+  cursor: default;
+}
+
+.state[fill="#F39C2C"] {
+  cursor: pointer;
+}
+
+.state[fill="#F39C2C"]:hover {
+  fill: var(--react-algeria-map-hover-fill) !important;
+  stroke: var(--react-algeria-map-hover-stroke) !important;
+  stroke-width: 1.2 !important;
+  filter: drop-shadow(0 4px 8px rgba(243,156,44,0.4));
+}

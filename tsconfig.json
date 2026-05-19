@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/app/pricing/page.js", "src/compoments/ContactForm.jsx"  ],
   "exclude": ["node_modules"]
 }
