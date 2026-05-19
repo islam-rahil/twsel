@@ -25,7 +25,7 @@ export default function Home() {
             {/* Map responsive avec aspect ratio */}
             <div className="w-full rounded-lg overflow-hidden shadow-lg aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199.7744929359358!2d3.0248579390855235!3d36.76116519320583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb3d5ed4eab9b%3A0x1de850a86f3b5afe!2sAMS%20Groupe!5e0!3m2!1sen!2sdz!4v1753195888333!5m2!1sen!2sdz"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.51600154937!2d3.027536676268281!3d36.75818697006603!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb210e6c058bd%3A0x2b6a31ba65217cb4!2s11%20Chem.%20de%20Val%20d&#39;Hydra%2C%20El%20Biar!5e0!3m2!1sfr!2sdz!4v1779187080147!5m2!1sfr!2sdz"
                 className="w-full h-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
