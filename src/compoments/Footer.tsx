@@ -41,10 +41,10 @@ export default function Footer() {
         <div className="absolute inset-0 flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 xl:px-24">
           <h1 className="flex flex-col gap-1 sm:gap-2 leading-[1.1]">
             <span className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold text-white">
-              Taking the leap?
+              Prêt à franchir le pas ?
             </span>
             <span className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-white/55">
-              Secure your quote now.
+              Obtenez votre devis des maintenant.
             </span>
           </h1>
 
@@ -52,7 +52,7 @@ export default function Footer() {
             href="/InscrivezVous"
             className="mt-5 sm:mt-6 md:mt-8 lg:mt-10 inline-flex w-fit text-black bg-white px-4 py-2 sm:px-5 sm:py-2.5 md:px-6 md:py-3 rounded-xl text-sm md:text-base font-semibold hover:bg-white/90 transition-colors"
           >
-            Get Started
+            Ouvrir un compte
           </Link>
         </div>
       </div>
@@ -72,7 +72,7 @@ export default function Footer() {
                 className="h-auto w-[120px] sm:w-[140px] md:w-[150px]"
               />
               <h2 className="text-sm md:text-base text-white max-w-md">
-                Turn to Logistic for the best-in-class Webflow Template tailored for modern freight.
+                Tournez-vous vers Logistic pour un modèle Webflow haut de gamme conçu pour le transport de marchandises moderne.
               </h2>
             </div>
             <span className="hidden lg:block text-sm text-white/60">
@@ -150,6 +150,7 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+            <span className="text-white/80">contact@twselexpress.com / inscription@twselexpress.com</span>
           </div>
         
 

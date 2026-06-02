@@ -50,25 +50,26 @@ export default function Hero() {
             {/* Texte + CTAs */}
             <div className="order-1 md:order-2 flex flex-col items-start text-left w-full">
               <h1 className="text-[2rem] xs:text-[2.4rem] sm:text-5xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl leading-[1.05] font-bold text-[#142335] tracking-tight">
-                Elevating the
+                Élever le
                 <br />
-                world of{" "}
-                <span style={{ color: BRAND.orange }}>Logistics.</span>
+                monde de la{" "}
+                <br />
+                <span style={{ color: BRAND.orange }}>logistique.</span>
               </h1>
 
               <p className="mt-4 md:mt-5 lg:mt-6 text-sm sm:text-base lg:text-lg text-[#142335] max-w-md leading-relaxed">
-                We set the standard in transporting goods from A to B.
+                Nous établissons la norme en matière de transport de marchandises d'un point A à un point B.
               </p>
 
               <div className="mt-6 sm:mt-7 md:mt-8 lg:mt-10 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-6 md:gap-8 lg:gap-10 w-full">
 
                 {/* CTA principal */}
                 <Link
-                  href="#quote"
+                  href="/InscrivezVous"
                   className="relative inline-block text-sm md:text-base font-semibold pb-1 transition-opacity hover:opacity-80 self-start sm:self-auto"
                   style={{ color: BRAND.orange }}
                 >
-                  Get a Quote
+                  InscrivezVous
                   <span
                     className="absolute left-0 -bottom-0.5 w-full h-[2px] rounded-full"
                     style={{ background: BRAND.orange }}
@@ -104,8 +105,12 @@ export default function Hero() {
                 </Link>
               </div>
             </div>
+            
           </div>
+                          
+
         </div>
+        
       </section>
 
       <Service />

@@ -31,9 +31,10 @@ export default function()
          <section className="flex flex-col justify-center items-center mt-10 sm:mt-60 gap-10 " >
             <div className="flex flex-col justify-center items-center max-w-5xl">
                 <span className="text-[#F5AA32] bg-[#F3F1FF] py-2 px-4 rounded-[10%]">Nos Services</span>
-                <h1 className="text-4xl sm:text-6xl text-center font-bold text-[#142335] mt-4 mx-2 sm:mx-0">
-                   From cargo transit to warehousing,
-                  <span className="text-[#F5AA32]">we offer unparalleled support.</span>
+                <h1 className="text-4xl sm:text-6xl text-center font-bold text-[#142335] mt-4 mx-2 sm:mx-0">Du transport de marchandises à l’entreposage,
+                  <span className="text-[#F5AA32]">
+                    nous offrons un accompagnement inégalé.
+                  </span>
                 </h1>
             </div>
 

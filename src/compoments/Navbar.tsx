@@ -4,13 +4,13 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
-const navLinks =  [
-    { label: "Home", href: "/" },
-    { label: "About", href: "/about" },
-    { label: "Services", href: "/services" },
-    { label: "Pricing", href: "/pricing" },
-    { label: "Contact", href: "/contact" },
-  ];
+const navLinks = [
+  { label: "Accueil", href: "/" },
+  { label: "À propos", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Tarifs", href: "/pricing" },
+  { label: "Contact", href: "/contact" },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
